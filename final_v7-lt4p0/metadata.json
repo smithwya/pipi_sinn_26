@@ -1,0 +1,81 @@
+{
+  "arrays_per_replica": [
+    "energy_mev",
+    "S0_phase_deg",
+    "P1_phase_deg",
+    "S2_phase_deg",
+    "D0_phase_deg",
+    "D2_phase_deg",
+    "F1_phase_deg",
+    "G2_phase_deg",
+    "S0_inelasticity",
+    "P1_inelasticity",
+    "S2_inelasticity",
+    "D0_inelasticity",
+    "F1_inelasticity",
+    "S0_partial_wave_re",
+    "S0_partial_wave_im",
+    "P1_partial_wave_re",
+    "P1_partial_wave_im",
+    "S2_partial_wave_re",
+    "S2_partial_wave_im",
+    "metadata_json"
+  ],
+  "checkpoint_count": 10184,
+  "created_unix": 1786414957.6476781,
+  "device": "cuda",
+  "elapsed_seconds": 331.69747018814087,
+  "energy_max_mev": 1500.0,
+  "energy_min_mev": 280.0,
+  "energy_points": 2441,
+  "energy_step_mev": 0.5,
+  "evaluation_path": "paper_model_forward",
+  "failed_count": 0,
+  "git_commit": "1d4da59d2036fe410d709bb5466a2edf4fc02d21",
+  "gpu_compute_capability": [
+    12,
+    1
+  ],
+  "gpu_name": "NVIDIA GB10",
+  "inelasticity_units": "dimensionless",
+  "loss_selection": "best_loss_components.total_loss_max (fallback total_loss) <= 4.0; then lowest-loss 10000",
+  "m_pi_gev": 0.13957,
+  "max_models_after_cut": 10000,
+  "numpy_version": "2.4.6",
+  "output_dtype": "float64",
+  "partial_wave_definition": "t=(eta*exp(2i*delta)-1)/(2i*sqrt(1-4*m_pi^2/s))",
+  "partial_wave_units": "dimensionless",
+  "passed_loss_cut_count": 10139,
+  "phase_units": "degrees",
+  "plotting_config": "configs/final_v7.yaml",
+  "plotting_config_sha256": "905b3ed847fa885b19b64e0f3424e1c78a64945b8775285c64d3d241fee05cd1",
+  "schema_version": "1.1",
+  "selected_count": 10000,
+  "summary_files": {
+    "ci68": {
+      "file": "ensemble_ci68.npz",
+      "percentiles": [
+        16.0,
+        84.0
+      ],
+      "sha256": "2efba9bd9b052a6e06e4c4959f1faccff3bb219060284c77a39c0256658e5a55"
+    },
+    "ci95": {
+      "file": "ensemble_ci95.npz",
+      "percentiles": [
+        2.5,
+        97.5
+      ],
+      "sha256": "99bca842ec12bdd3d75d69c6cfe85bc07964e46f2fc452e0f14f21bc33add03f"
+    },
+    "median": {
+      "file": "ensemble_median.npz",
+      "percentiles": [
+        50.0
+      ],
+      "sha256": "7eb40ba8a832d7fb35398f57f7969b220d78743de6e0bef9de335b1d4699f496"
+    }
+  },
+  "torch_cuda_version": "13.0",
+  "torch_version": "2.13.0+cu130"
+}
